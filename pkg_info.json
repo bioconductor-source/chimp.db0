@@ -1,0 +1,8 @@
+{
+  "filename": "chimp.db0_3.22.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "chimp.db0",
+  "source_ver": "src/contrib/chimp.db0_3.22.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/chimp.db0_3.22.0.tar.gz",
+  "version": "3.22.0"
+}
